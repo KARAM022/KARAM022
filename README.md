@@ -1,51 +1,106 @@
-<img src="https://raw.githubusercontent.com/KARAM022/KARAM022/main/src/Screenshot%202024-01-07%20171311.png" alt="bootstrap" width="100%"/>
-<img align="right" alt="Coding" width="400" src="https://iiif.micr.io/rAERt/full/600,/0/default.jpg">
+<img src="./assets/hello.png" width="100%" alt="Introduction">
 
-- 🔭 I’m currently working on [GMAO](https://github.com/KARAM022/stage-GMAO)
+<br>
 
-- 🌱 I’m currently learning **Laravel, React and mySQL**
+<div align="center">
+  <a href="https://PORTFOLIO.com">
+    <img src="./assets/portfolio.png" width="150" alt="Portfolio">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://PORTFOLIO.com#experience">
+    <img src="./assets/journey.png" width="150" alt="journey">
+  </a>
+</div>
 
-- 📫 How to reach me **my0fav0library@gmail.com**
+<br>
 
-<h3 align="left">Connect with me:</h3>
+<h2 align="left">What I Use to Build</h2>
+
+<img align="right" src="./assets/note-1.png" width="32%" alt="Note">
+
+<a href="https://PORTFOLIO.com#skills" align="right"><img src="./assets/skills/react.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills" align="right"><img src="./assets/skills/js.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills" align="right"><img src="./assets/skills/html.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills" align="right"><img src="./assets/skills/css.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills" align="right"><img src="./assets/skills/bootstrap.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills" align="right"><img src="./assets/skills/jquery.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills" align="right"><img src="./assets/skills/tailwind.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills"><img src="./assets/skills/laravel.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills"><img src="./assets/skills/php.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills"><img src="./assets/skills/python.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills"><img src="./assets/skills/node.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills"><img src="./assets/skills/express.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills"><img src="./assets/skills/flutter.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills"><img src="./assets/skills/mining.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills"><img src="./assets/skills/bigdata.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills"><img src="./assets/skills/warehousing.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills"><img src="./assets/skills/quality.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills"><img src="./assets/skills/powerbi.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills"><img src="./assets/skills/mysql.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills"><img src="./assets/skills/mongodb.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills"><img src="./assets/skills/pandas.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills"><img src="./assets/skills/matplotlib.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills"><img src="./assets/skills/seaborn.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills"><img src="./assets/skills/git.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills"><img src="./assets/skills/github.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills"><img src="./assets/skills/gitlab.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills"><img src="./assets/skills/linux.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills"><img src="./assets/skills/nginx.png" width="40"></a>
+<a href="https://PORTFOLIO.com#skills"><img src="./assets/skills/shell.png" width="40"></a>
+
+<br>
+
+<h2 align="left">GitHub Activity</h2>
+
+<img
+  src="./assets/note-2.png"
+  width="30%"
+  alt="Note"
+  align="left"
+/>
+
+<img
+  src="https://streak-stats.demolab.com/?user=KARAM022&theme=default&hide_border=true&background=fdfdfd&ring=0022ff&fire=0022ff&currStreakLabel=0022ff&sideLabels=0022ff&currStreakNum=0022ff&sideNums=0022ff&dates=0022ff"
+  width="65%"
+  alt="GitHub Streak"
+  align="right"
+/>
+
+<br clear="all" />
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=KARAM022&show_icons=true&hide_border=true&bg_color=fdfdfd&title_color=0022ff&text_color=0022ff&icon_color=0022ff"
+    width="56%"
+    alt="GitHub Statistics"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=KARAM022&layout=compact&langs_count=6&hide_border=true&bg_color=fdfdfd&title_color=0022ff&text_color=0022ff"
+    width="42%"
+    alt="Most Used Languages"
+  />
+</p>
+
+<br>
+
+<h2 align="left">Let's Connect</h2>
+
+<img align="right" src="./assets/note-3.png" width="32%" alt="Contact Note">
+
 <p align="left">
-<a href="https://discord.com/channels/@me/1021893900375425054" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="1021893900375425054" height="30" width="40" /></a>
+  <img src="https://img.icons8.com/ios-filled/50/0022ff/new-post.png" width="18" alt="Email icon" />
+  <b>Email:</b> <a href="mailto:ouafik0karam@gmail.com">ouafik0karam@gmail.com</a>
+  <br><br>
+  <img src="https://img.icons8.com/ios-filled/50/0022ff/linkedin.png" width="18" alt="LinkedIn icon" />
+  <b>LinkedIn:</b> <a href="https://www.linkedin.com/in/karam-ouafik-67b040279">in/karam-ouafik-67b040279</a>
+  <br><br>
+  <img src="https://img.icons8.com/ios-filled/50/0022ff/phone.png" width="18" alt="Phone icon" />
+  <b>Phone:</b> <a href="tel:+212608310554">+212 6 08 31 05 54</a>
+  <br><br>
+  <img src="https://img.icons8.com/ios-filled/50/0022ff/domain.png" width="18" alt="Portfolio icon" />
+  <b>Portfolio:</b> <a href="https://PORTFOLIO.com#contact">Write to me</a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
+<br clear="all" />
 
-<a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a>
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
-
-<a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>
-<a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a>
-<a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a>
-<a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a>
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a>
-
-</p>
-
-
-<img alt="sunflower" align='left' width="300" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5jcnFf7F6mN2-QYESUy4E7CBhZoe4m83tEpVxh_tXJhmJ7IJtIaY3JItp9TzYttq6__c&usqp=CAU">
-
-
-<p><img align='right' src="https://github-readme-streak-stats.herokuapp.com?user=KARAM022&theme=react" alt="karam022" /></p>
-
-<p>&nbsp;<img align='right' src="https://github-readme-stats.vercel.app/api?username=KARAM022&theme=react&show_icons=true" alt="karam022" /></p>
-
-<p><img src="https://github-readme-stats.vercel.app/api/top-langs?username=karam022&theme=react&show_icons=true&locale=en&layout=compact" alt="karam022" /></p>
-
-
-
-
-
-
-
-<img src="https://raw.githubusercontent.com/KARAM022/KARAM022/main/src/Screenshot%202024-01-07%20190819.png" alt="bootstrap" width="100%"/>
-
+<img align="center" src="./assets/note-4.png" width="100%" alt="Note">
