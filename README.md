@@ -70,12 +70,12 @@
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=KARAM022&show_icons=true&hide_border=true&bg_color=fdfdfd&title_color=0022ff&text_color=0022ff&icon_color=0022ff"
+    src="https://github-stats-extended.vercel.app/api?username=KARAM022&show_icons=true&hide_border=true&bg_color=fdfdfd&title_color=0022ff&text_color=0022ff&icon_color=0022ff"
     width="56%"
     alt="GitHub Statistics"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=KARAM022&layout=compact&langs_count=6&hide_border=true&bg_color=fdfdfd&title_color=0022ff&text_color=0022ff"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=KARAM022&layout=compact&langs_count=6&hide_border=true&bg_color=fdfdfd&title_color=0022ff&text_color=0022ff"
     width="42%"
     alt="Most Used Languages"
   />
